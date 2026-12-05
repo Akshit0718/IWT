@@ -1,0 +1,50 @@
+/* Element Selector */
+body {
+    font-family: Arial;
+    color: darkblue;
+}
+
+/* Class Selector */
+.student {
+    background-color: lightgray;
+    padding: 20px;
+}
+
+/* ID Selector */
+#name {
+    color: red;
+    font-size: 28px;
+}
+
+/* Attribute Selector */
+input[type="text"] {
+    border: 2px solid blue;
+    padding: 5px;
+}
+
+/* Combined Selector */
+.student p {
+    color: darkgreen;
+}
+
+/* Specificity Demonstration */
+p {
+    color: black;
+}
+
+.highlight {
+    color: orange;
+}
+
+#important {
+    color: purple;
+}
+
+/* Inheritance */
+.student {
+    font-size: 18px;
+}
+
+.student span {
+    font-weight: bold;
+}

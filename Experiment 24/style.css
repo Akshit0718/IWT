@@ -1,0 +1,26 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Hero Section Gradient Background */
+.hero-section {
+    background: linear-gradient(135deg, #212529 0%, #343a40 100%);
+    min-height: 100vh;
+    padding-top: 80px;
+}
+
+/* Card Hover Elevation Effect */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Custom Text Color utility */
+.text-purple {
+    color: #6f42c1 !important;
+}
