@@ -1,6 +1,6 @@
 Personal Portfolio Website (IWT Experiments 22 & 23)
 
-Live Deployed Website: [github.io](https://akshit0718.github.io/IWT-Pages/)
+Live Deployed Website: [github.io](https://akshit0718.github.io/IWT-pages/)
 
 Experiment 23: Website Maintenance & Changelog (Updates from Experiment 22)
 
